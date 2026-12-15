@@ -1,0 +1,8 @@
+[theme]
+baseFontSize = 20
+base = "light"
+primaryColor = "#EF7055"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F5"
+textColor = "#202020"
+font = "sans serif"
